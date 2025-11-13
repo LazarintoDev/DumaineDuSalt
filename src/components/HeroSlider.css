@@ -1,0 +1,54 @@
+body {
+  overflow-x: hidden;
+}
+
+.hero-slider {
+  font-family: 'Argesta';
+  width: 100vw;
+  max-width: 100%;
+  height: 80vh;
+  overflow: hidden;
+  position: relative;
+  margin: 0 auto; /* Centra el slider */
+}
+
+.hero-slider img {
+  width: 100vw;
+  height: 100%; /* Asegura que la imagen cubra todo el contenedor */
+  object-fit: cover; /* Muestra la imagen completa sin distorsión */
+  display: block;
+  margin: 40px auto 0 auto; /* Agrega un margen superior para bajar la imagen */
+  background: #000; /* Opcional: fondo negro para las bandas laterales */
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+  z-index: 2;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.hero-text h2 {
+  font-size: 1.8rem;
+  margin-top: 1rem;
+}
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.4); /* opcional para contraste */
+  padding: 1rem 2rem;
+  border-radius: 10px;
+}

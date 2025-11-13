@@ -1,0 +1,111 @@
+{
+  "mainTitle": "Willkommen im Domaine de Sault",
+  "welcome": "Ihr Traumaufenthalt beginnt hier",
+  "tittle": "Entdecken Sie den Charme unserer Landhäuser in der Auvergne, wo Komfort und Natur aufeinandertreffen.",
+  "nav": {
+    "book": "Startseite",
+    "lodging": "Zimmer",
+    "prices": "Preise",
+    "review": "Bewertungen",
+    "contact": "Kontakt",
+    "location": "Lage"
+  },
+  "languages": {
+    "fr": "Français",
+    "en": "English",
+    "es": "Español",
+    "de": "Deutsch"
+  },
+  "book.selected": "Ausgewählt:",
+  "book.checkAvailability": "Verfügbarkeit prüfen",
+  "book.selectDate": "TT/MM/JJJJ",
+  "book.nights": "Nächte",
+  "book.checkIn": "Anreise",
+  "book.checkOut": "Abreise",
+  "book.rooms": "Zimmer",
+  "book.adults": "Erwachsene",
+  "book.children": "Kinder",
+  "book.search": "Suchen",
+  "book.promoCode": "Promo-Code",
+  "nights_one": "1 Nacht",
+  "nights_other": "{{count}} Nächte",
+  "book.checkInLabel": "Anreise",
+  "book.checkOutLabel": "Abreise",
+  "book.titleh2": "Buchen Sie Ihren Aufenthalt im Domaine de Sault",
+  "rooms": {
+    "title": "Entdecken Sie unsere Zimmer",
+    "button": "Jetzt buchen",
+    "list": {
+      "gite": {
+        "name": "Gîte Valentin",
+        "description": "Ein gemütlicher Ort für die ganze Familie",
+        "features": ["Doppelbett", "WiFi", "Gartenblick"],
+        "price": "Ab 120€/Nacht",
+        "image": "/photos/rooms/gite_valentin/salon.png"
+      },
+      "autrefois": {
+        "name": "Autrefois",
+        "description": "Rustikaler und traditioneller Charme",
+        "features": ["Eigenes Bad", "Kamin", "Ländlicher Blick"],
+        "price": "Ab 110€/Nacht",
+        "image": "/photos/rooms/autrefois/salon.png"
+      },
+      "hubert": {
+        "name": "Hubert Zimmer",
+        "description": "Komfortables Doppelzimmer mit Tageslicht",
+        "features": ["Doppelbett", "Schrank", "Gemeinschaftsbad"],
+        "price": "Ab 100€/Nacht",
+        "image": "/photos/rooms/hubert/cama_hubert_resultado.avif"
+      },
+      "oiseaux": {
+        "name": "Oiseaux Zimmer",
+        "description": "Ruhiges Zimmer mit Waldsicht",
+        "features": ["Einzelbett", "WiFi", "Schreibtisch"],
+        "price": "Ab 95€/Nacht",
+        "image": "/photos/rooms/oiseaux/cama_oiseaux_resultado.avif"
+      },
+      "adelaide": {
+        "name": "Adelaide Zimmer",
+        "description": "Elegant und geräumig, ideal für Paare",
+        "features": ["Großes Doppelbett", "Eigenes Bad", "Balkon"],
+        "price": "Ab 130€/Nacht",
+        "image": "/photos/rooms/adelaide/adelaide_salon.avif"
+      },
+      "salome": {
+        "name": "Salomé Zimmer",
+        "description": "Gemütliches Zimmer mit klassischer Einrichtung",
+        "features": ["Doppelbett", "WiFi", "Gartenblick"],
+        "price": "Ab 110€/Nacht",
+        "image": "/photos/rooms/salome/salome2_resultado.avif"
+      }
+    }
+  },
+  "reviews.title": "Was unsere Gäste über uns sagen",
+  "location.title": "Finden Sie uns",
+  "location.description": "Das Domaine de Sault liegt inmitten der Natur im Herzen der Auvergne, mit einfachem Zugang mit dem Auto und nur wenige Kilometer von Dore-l'Église entfernt.",
+  "contact.title": "Kontaktieren Sie uns",
+  "footer": {
+    "navigation": "Navigation",
+    "contact": "Kontakt",
+    "more": "Folgen Sie uns",
+    "partners": "Unsere Partner"
+  },
+  "roomDetail": {
+    "notFound": "Zimmer nicht gefunden.",
+    "back": "Zurück",
+    "size": "Größe: {{size}}",
+    "rating": "Bettkomfort: {{rating}}, basierend auf {{reviewsCount}} Bewertungen",
+    "priceLabel": "Preis",
+    "bathroom": "Badezimmer",
+    "views": "Aussicht auf:",
+    "amenities": "Ausstattung:",
+    "capacity": "Kapazität",
+    "bed": "Bett",
+    "cancellation": "Stornierungsbedingungen",
+    "payment": "Zahlung",
+    "breakfast": "Frühstück",
+    "availability": "Verfügbarkeit",
+    "nights": "Aufenthalt",
+    "priceDetail": "Endpreis"
+  }
+}
